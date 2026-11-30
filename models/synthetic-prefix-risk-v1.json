@@ -1,0 +1,46 @@
+{
+  "schema": "buytron-prefix-correction-risk-v1",
+  "features": [
+    "bias",
+    "category",
+    "colour",
+    "size",
+    "brand",
+    "budget",
+    "slot_coverage",
+    "core_complete",
+    "pending",
+    "ambiguous",
+    "prefix_length",
+    "devanagari",
+    "romanized_hinglish",
+    "repair_cue",
+    "recent_repair"
+  ],
+  "weights": [
+    -1.7104779995674577,
+    -0.04302853960716839,
+    -0.1185214960126341,
+    0.1569479462081462,
+    -0.10837958212639014,
+    0.15670989841067895,
+    0.008745645374526526,
+    0.1488448145935512,
+    0.0,
+    0.0,
+    -0.2301427291163323,
+    0.17632644703753728,
+    0.21547982206306682,
+    -0.24152358837511173,
+    -0.17579718459935142
+  ],
+  "training": {
+    "data_scope": "synthetic train split only; not real-shopper calibration",
+    "seed": 274091,
+    "train_sha256": "14d808aa339ee7281d6d3f13cb0d8d1d8fc09156de5c123d8c7fb60b854e73e2",
+    "commit_points": 138,
+    "invalidated": 22,
+    "stable": 116,
+    "feature_warning": "Risk score is uncalibrated; tune thresholds on tune, never on holdout."
+  }
+}

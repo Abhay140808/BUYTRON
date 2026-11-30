@@ -1,0 +1,31 @@
+{
+  "calibrator": {
+    "format": "buytron-binned-calibrator-v1",
+    "bins": [
+      [
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "support": {
+      "1.0": 1323
+    }
+  },
+  "report": {
+    "artifact": "buytron-synthetic-early-commit-calibration-v1",
+    "data_scope": "synthetic generated requests only; not human-shopper calibration",
+    "seed": 20261125,
+    "catalogue_sha256": "59a52102c3e3ae22fb2ee2115451f57d48e384ef60061985f882f2defe159f93",
+    "train_requests": 4392,
+    "train_singleton_observations": 1323,
+    "train_singleton_accuracy": 1.0,
+    "train_wilson_lower_95": 0.9971047033798157,
+    "holdout_requests": 978,
+    "holdout_singleton_observations": 349,
+    "holdout_singleton_accuracy": 1.0,
+    "commit_lower_bound_threshold": 0.95,
+    "early_commit_release_enabled": true,
+    "warning": "The bound is descriptive of this synthetic sample and does not establish real-world calibration."
+  }
+}
