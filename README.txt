@@ -3,9 +3,6 @@ This is the BUYTRON E5 source bundle
 Default model (BUYTRON E5): two-token search stability with a correction-cue latch. 
 Runtime code uses the Python standard library.
 
-Extract the official Challenge 1 starter kit separately. From this directory, run:
-  python -B <starter-kit>/evaluate.py --agent agent.py --log public-dev-output.jsonl
-
 Run the included core tests with:
   python -B -m unittest discover -s tests -p "test_*.py" -v
 
