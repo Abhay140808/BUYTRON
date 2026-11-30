@@ -1,6 +1,6 @@
 This is the BUYTRON E5 source bundle
 
---> agent.py is the adapter for BUYTRON E5
+--> agent.py is the adapter for BUYTRON E5 (it exposes BUYTRON E5 through the AgentX evaluator’s Agent interface)
 
 -->Default model (BUYTRON E5): two-token search stability with a correction-cue latch. 
 
